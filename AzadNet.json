@@ -1,24 +1,9 @@
 [
   {
-    "server": "31.57.108.24",
-    "server_port": 154,
-    "password": "eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇦🇪AE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "152.53.1.57",
-    "server_port": 8388,
-    "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
-    "method": "chacha20-ietf-poly1305",
+    "server": "8.6.112.0",
+    "server_port": 443,
+    "password": "o�\u001b׏Z",
+    "method": "��]y�_�}���9yϼ�~og",
     "remarks": "🇦🇹AT(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -45,516 +30,6 @@
     "udpdns": false
   },
   {
-    "server": "8.6.112.0",
-    "server_port": 443,
-    "password": "o�\u001b׏Z",
-    "method": "��]y�_�}���9yϼ�~og",
-    "remarks": "🇦🇹AT(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "177.3.221.248",
-    "server_port": 443,
-    "password": "s�]",
-    "method": "��^u���F���8�ϼ����xۗ",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.236",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.236",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.207",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.176.19",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.197",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson2.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.176.19",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson7.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.197",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson1.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.197",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "177.202.76.30",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.190.223",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson14.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson9.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "200.102.179.179",
-    "server_port": 8388,
-    "password": "itzvpn@321",
-    "method": "aes-256-gcm",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.236",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson2.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson14.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson7.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.236",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "177.202.76.30",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.178.207",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "201.58.190.223",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇧🇷BR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "167.17.64.27",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇨🇦CA(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "192.99.151.230",
-    "server_port": 8388,
-    "password": "itzvpn@321",
-    "method": "aes-256-gcm",
-    "remarks": "🇨🇦CA(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "51.79.85.185",
-    "server_port": 8118,
-    "password": "cdBIDV42DCwnfIN",
-    "method": "aes-256-gcm",
-    "remarks": "🇨🇦CA(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "51.79.64.198",
-    "server_port": 8119,
-    "password": "cdBIDV42DCwnfIN",
-    "method": "aes-256-gcm",
-    "remarks": "🇨🇦CA(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "134.195.198.163",
-    "server_port": 443,
-    "password": "PmCqK98WqhSC",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇨🇦CA(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "51.79.49.116",
-    "server_port": 8882,
-    "password": "kDWvXYZoTBcGkC4",
-    "method": "aes-256-gcm",
-    "remarks": "🇨🇦CA(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "51.222.155.32",
-    "server_port": 5003,
-    "password": "g5MeD6Ft3CWlJId",
-    "method": "aes-256-gcm",
-    "remarks": "🇨🇦CA(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.22.95.183",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
-    "remarks": "🇨🇦CA(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
     "server": "51.222.200.165",
     "server_port": 5000,
     "password": "Y6R9pAtvxxzmGC",
@@ -570,355 +45,10 @@
     "udpdns": false
   },
   {
-    "server": "23.166.88.189",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇨🇭CH(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "23.166.88.127",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇨🇭CH(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.254.167.157",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "193.108.116.98",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "178.162.254.38",
-    "server_port": 8388,
-    "password": "itzvpn@321",
-    "method": "aes-256-gcm",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.115.219",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.119.13",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.245.167.223",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.57.86",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "57.129.76.233",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.38.49",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.245.170.82",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.117.187",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.254.143.251",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.106.54",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "ifi1.modemjibi.com",
-    "server_port": 993,
-    "password": "",
-    "method": "׷�w�{��4��6i���~]Z�_��",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.73.203",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.53.194",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "89.167.2.185",
-    "server_port": 993,
-    "password": "",
-    "method": "׷�w�{��4��6i���~]Z�_��",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "ifi1.modemjibi.com",
-    "server_port": 993,
-    "password": "",
-    "method": "׷�w�{��4��6i���~]Z�_��",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.254.169.3",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "93.123.101.198",
-    "server_port": 443,
-    "password": "s������9ٿ�ߞ�k�=�����6",
-    "method": "k~",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
     "server": "188.34.142.174",
     "server_port": 444,
     "password": "y�_��\u001aw�8�O����]\u001b�����}",
     "method": "u�",
-    "remarks": "🇩🇪DE(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.56.98",
-    "server_port": 443,
-    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-    "method": "2022-blake3-chacha20-poly1305",
     "remarks": "🇩🇪DE(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -960,6 +90,21 @@
     "udpdns": false
   },
   {
+    "server": "24c-48cf-8-de-d.vitaminp.ir",
+    "server_port": 443,
+    "password": "�M�s�<q���>�\u001e�\u001aӎ�",
+    "method": "�O_{�",
+    "remarks": "🇩🇪DE(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
     "server": "45.153.245.217",
     "server_port": 443,
     "password": "�G8",
@@ -975,101 +120,11 @@
     "udpdns": false
   },
   {
-    "server": "158.173.20.208",
+    "server": "24c-48cf-8-de-d.vitaminp.ir",
     "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
-    "remarks": "🇩🇰DK(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "158.173.20.171",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
-    "remarks": "🇩🇰DK(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "85.155.226.213",
-    "server_port": 2089,
-    "password": "R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇪🇸ES(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "S23.fusetea.ir",
-    "server_port": 2089,
-    "password": "DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇪🇸ES(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "s23.fusetea.ir",
-    "server_port": 2089,
-    "password": "R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇪🇸ES(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "85.155.226.213",
-    "server_port": 2089,
-    "password": "DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇪🇸ES(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "185.215.132.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇪🇸ES(AzadNet.t.me)",
+    "password": "�M�s�<q���>�\u001e�\u001aӎ�",
+    "method": "�O_{�",
+    "remarks": "🇩🇪DE(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -1095,11 +150,11 @@
     "udpdns": false
   },
   {
-    "server": "23.162.152.245",
+    "server": "55661dt.nl9.hopnode.icu",
     "server_port": 443,
-    "password": "ySGkGhr2sKHV",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇫🇷FR(AzadNet.t.me)",
+    "password": "��\u001a����~��={���\u001b",
+    "method": "�ݵ�[�",
+    "remarks": "🇫🇮FI(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -1110,41 +165,11 @@
     "udpdns": false
   },
   {
-    "server": "leviko-fr5418.shopingggg.ir",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇫🇷FR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "172.99.189.142",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇫🇷FR(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "leviko-fr1459.shopingggg.ir",
+    "server": "55661dt.nl9.hopnode.icu",
     "server_port": 443,
-    "password": "ySGkGhr2sKHV",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇫🇷FR(AzadNet.t.me)",
+    "password": "��\u001a����~��={���\u001b",
+    "method": "�ݵ�[�",
+    "remarks": "🇫🇮FI(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -1155,11 +180,11 @@
     "udpdns": false
   },
   {
-    "server": "57.131.27.21",
-    "server_port": 8388,
-    "password": "itzvpn@321",
-    "method": "aes-256-gcm",
-    "remarks": "🇫🇷FR(AzadNet.t.me)",
+    "server": "55661dt.nl9.hopnode.icu",
+    "server_port": 443,
+    "password": "��\u001a����~��={���\u001b",
+    "method": "�ݵ�[�",
+    "remarks": "🇫🇮FI(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -1185,52 +210,7 @@
     "udpdns": false
   },
   {
-    "server": "79.127.184.104",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "31.76.21.252",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson5.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "141.98.101.179",
+    "server": "leviko-gb6088.shopingggg.ir",
     "server_port": 443,
     "password": "shadowsocks",
     "method": "aes-128-gcm",
@@ -1260,232 +240,7 @@
     "udpdns": false
   },
   {
-    "server": "82.110.60.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "178.105.133.160",
-    "server_port": 4443,
-    "password": "�O���~y���m��W[",
-    "method": "����_\u001d��<��",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "178.105.133.160",
-    "server_port": 4443,
-    "password": "��;k�\u001aӯ�ۖ�kn7�ǝ{�u",
-    "method": "�ƶk�",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "185.176.204.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.207",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.179",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.193",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.180",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.206",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.184",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.200",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.205",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.162",
-    "server_port": 443,
-    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.202",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.190",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.157",
+    "server": "82.38.31.62",
     "server_port": 8080,
     "password": "oZIoA69Q8yhcQV8ka3Pa3A",
     "method": "chacha20-ietf-poly1305",
@@ -1500,7 +255,7 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.183",
+    "server": "82.38.31.217",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1515,37 +270,7 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.198",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.194",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.219",
+    "server": "82.38.31.211",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1575,7 +300,7 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.217",
+    "server": "82.38.31.220",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1590,7 +315,22 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.62",
+    "server": "82.38.31.178",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.61",
     "server_port": 8080,
     "password": "oZIoA69Q8yhcQV8ka3Pa3A",
     "method": "chacha20-ietf-poly1305",
@@ -1605,7 +345,7 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.185",
+    "server": "82.38.31.189",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1620,7 +360,37 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.208",
+    "server": "82.38.31.200",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.218",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.190",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1650,54 +420,9 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.210",
+    "server": "82.38.31.183",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.189",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.165",
-    "server_port": 443,
-    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.46",
-    "server_port": 8080,
-    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
     "method": "chacha20-ietf-poly1305",
     "remarks": "🇬🇧GB(AzadNet.t.me)",
     "route": "all",
@@ -1725,7 +450,7 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.186",
+    "server": "82.38.31.215",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1740,7 +465,172 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.204",
+    "server": "82.38.31.157",
+    "server_port": 8080,
+    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.176",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.198",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.180",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.208",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.162",
+    "server_port": 443,
+    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.194",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.206",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.46",
+    "server_port": 8080,
+    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.185",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.199",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.207",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1770,21 +660,6 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.35",
-    "server_port": 8080,
-    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
     "server": "82.38.31.182",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
@@ -1800,7 +675,292 @@
     "udpdns": false
   },
   {
+    "server": "82.38.31.184",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.186",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.165",
+    "server_port": 443,
+    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.219",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.192",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.193",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "141.98.101.179",
+    "server_port": 443,
+    "password": "shadowsocks",
+    "method": "aes-128-gcm",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.179",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "94.156.250.148",
+    "server_port": 7001,
+    "password": "RexnBgU7EV5ADxG",
+    "method": "aes-256-gcm",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
     "server": "82.38.31.214",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.204",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "141.98.101.182",
+    "server_port": 443,
+    "password": "shadowsocks",
+    "method": "aes-128-gcm",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.35",
+    "server_port": 8080,
+    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.205",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "185.176.204.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.46",
+    "server_port": 8080,
+    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+    "method": "chacha20-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.218",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.195",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.178",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "82.38.31.210",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1830,37 +990,7 @@
     "udpdns": false
   },
   {
-    "server": "82.38.31.211",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "31.76.21.252",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "82.38.31.178",
+    "server": "82.38.31.202",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
@@ -1878,37 +1008,22 @@
     "server": "82.38.31.220",
     "server_port": 8080,
     "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-poly1305",
+    "remarks": "🇬🇧GB(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "tr.subscriptionservice.ir",
+    "server_port": 2089,
+    "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH",
     "method": "chacha20-ietf-poly1305",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson5.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇬🇧GB(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "213.176.92.148",
-    "server_port": 40647,
-    "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg\/cUUY=",
-    "method": "aes-256-gcm",
     "remarks": "🇭🇰HK(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -1920,10 +1035,25 @@
     "udpdns": false
   },
   {
-    "server": "78.17.215.141",
+    "server": "tr.subscriptionservice.ir",
+    "server_port": 2089,
+    "password": "lZZzfo1mqH7PqnloAogdi2XBhlgiofMy",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇭🇰HK(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "54.217.18.41",
     "server_port": 443,
-    "password": "s������9ٿ�ߞ�k�=�����6",
-    "method": "k~",
+    "password": "0F8GhH\/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+    "method": "2022-blake3-chacha20-poly1305",
     "remarks": "🇮🇪IE(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -1935,10 +1065,10 @@
     "udpdns": false
   },
   {
-    "server": "78.17.215.141",
+    "server": "6d0d3ct.se5.h1clayd.shop",
     "server_port": 443,
-    "password": "s������9ٿ�ߞ�k�=�����6",
-    "method": "k~",
+    "password": "ko�o�>׆��\u001c{~5",
+    "method": "��\u001e�f��n���",
     "remarks": "🇮🇪IE(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -1965,10 +1095,25 @@
     "udpdns": false
   },
   {
-    "server": "8.211.130.59",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
+    "server": "213.176.16.147",
+    "server_port": 1080,
+    "password": "h4DvY5AJqopnzop4dSuyaegyGqOKNkNz",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇮🇷IR(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "138.2.6.122",
+    "server_port": 10001,
+    "password": "Vk1Zid3Cjybl80vYCWPk\/g==",
+    "method": "aes-128-gcm",
     "remarks": "🇯🇵JP(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -1980,22 +1125,7 @@
     "udpdns": false
   },
   {
-    "server": "8.216.0.168",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.74.0.207",
+    "server": "8.216.6.19",
     "server_port": 5555,
     "password": "123456",
     "method": "aes-256-gcm",
@@ -2025,861 +1155,6 @@
     "udpdns": false
   },
   {
-    "server": "8.209.196.11",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.11.25",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.245.40.193",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.249.205",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.8.135",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.7.248",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.74.40.243",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.8.84",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.14.94",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.91.15.111",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.9.154",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.8.0",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.91.31.150",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.74.49.154",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.17.52",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.91.18.202",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.132.94",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.221.90",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.16.102",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.15.30",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.9.217",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.253.213",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.245.32.129",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.74.27.11",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.245.42.226",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.198.176",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.18.170",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.129.80",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.245.25",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.15.46",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.197.190",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.6.19",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.14.14",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.9.41",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.74.41.139",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.154.126",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.8.185",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.74.17.125",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.91.16.50",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "203.137.165.164",
-    "server_port": 57554,
-    "password": "w��",
-    "method": "��\u001dM���\u001b��<����>}�5�M",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.221.183",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.128.146",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.174.60",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.6.223",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "203.137.165.164",
-    "server_port": 57554,
-    "password": "s��",
-    "method": "��9{n���5s�5�_�w޾�_�N",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "154.31.114.162",
-    "server_port": 8443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.18.189",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.9.15",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.22.87.240",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.22.87.204",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.3.83",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.199.75",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.17.189",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.91.15.175",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.209.222.150",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.18.167",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.3.160",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
     "server": "154.31.112.237",
     "server_port": 26418,
     "password": "�\u001c����m�����f��]<",
@@ -2895,11 +1170,11 @@
     "udpdns": false
   },
   {
-    "server": "8.216.5.89",
-    "server_port": 5555,
-    "password": "123456",
+    "server": "211.233.33.228",
+    "server_port": 8388,
+    "password": "qpowi_vip_tunnel_2026_secure",
     "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
+    "remarks": "🇰🇷KR(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -2910,99 +1185,9 @@
     "udpdns": false
   },
   {
-    "server": "8.216.18.173",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.174.191",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.74.40.77",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.216.9.151",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "47.245.54.15",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "8.211.131.30",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "🇯🇵JP(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "193.29.139.234",
-    "server_port": 8080,
-    "password": "4a2rfixophdjffa8KVA4Aa",
+    "server": "193.29.139.235",
+    "server_port": 443,
+    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
     "method": "chacha20-ietf-poly1305",
     "remarks": "🇳🇱NL(AzadNet.t.me)",
     "route": "all",
@@ -3015,39 +1200,9 @@
     "udpdns": false
   },
   {
-    "server": "193.29.139.212",
+    "server": "193.29.139.168",
     "server_port": 8080,
     "password": "QCXDxuDlTTMD7jtgHUjIoj",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇳🇱NL(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "83.143.112.79",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇳🇱NL(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "193.29.139.147",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
     "method": "chacha20-ietf-poly1305",
     "remarks": "🇳🇱NL(AzadNet.t.me)",
     "route": "all",
@@ -3075,40 +1230,10 @@
     "udpdns": false
   },
   {
-    "server": "193.29.139.235",
+    "server": "82.118.22.161",
     "server_port": 443,
-    "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇳🇱NL(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "83.143.112.79",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇳🇱NL(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "156.67.120.205",
-    "server_port": 51628,
-    "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF",
-    "method": "chacha20-ietf-poly1305",
+    "password": "ߏ�og�{���zs��",
+    "method": "Ӟ<�z��\u001b�",
     "remarks": "🇵🇱PL(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -3180,116 +1305,11 @@
     "udpdns": false
   },
   {
-    "server": "leviko-sg3063.shopingggg.ir",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.88.107.47",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.88.106.73",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.88.107.74",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.88.106.74",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "129.150.59.74",
-    "server_port": 14384,
-    "password": "sUR6Ny8Y6PSvHhl\/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=",
-    "method": "2022-blake3-aes-256-gcm",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "27.124.5.86",
-    "server_port": 8388,
-    "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=",
-    "method": "2022-blake3-aes-256-gcm",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "krd.80782636.xyz",
+    "server": "196.242.10.64",
     "server_port": 443,
-    "password": "��8��\u001b׿��;q��G���\u001d",
-    "method": "u�t�",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
+    "password": "���Ǿ�G\u001eo���N8",
+    "method": "�_�9�G���",
+    "remarks": "🇸🇨SC(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -3300,10 +1320,10 @@
     "udpdns": false
   },
   {
-    "server": "142.91.101.39",
-    "server_port": 627,
-    "password": "�����9��w����y���",
-    "method": "k}���",
+    "server": "sg.075661.xyz",
+    "server_port": 47776,
+    "password": "��;㟚��~{n6�v��]",
+    "method": "��\u001a��5��",
     "remarks": "🇸🇬SG(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -3330,66 +1350,6 @@
     "udpdns": false
   },
   {
-    "server": "43.170.8.95",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "43.156.62.218",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "krd.80782636.xyz",
-    "server_port": 443,
-    "password": "��8��\u001b׿��;q��G���\u001d",
-    "method": "u�t�",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "43.156.62.218",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇸🇬SG(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
     "server": "142.91.101.39",
     "server_port": 627,
     "password": "�W\\k�;�߼������߭y��8",
@@ -3405,326 +1365,26 @@
     "udpdns": false
   },
   {
-    "server": "153.56.229.218",
+    "server": "142.91.101.39",
+    "server_port": 627,
+    "password": "�����9��w����y���",
+    "method": "k}���",
+    "remarks": "🇸🇬SG(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "43.156.62.218",
     "server_port": 443,
-    "password": "uϛsw~y�����s��",
-    "method": "m�\u001dm�7�~z��",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "185.164.175.81",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson15.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.102.174.147",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.103.231.2",
-    "server_port": 443,
-    "password": "s������9ٿ�ߞ�k�=�����6",
-    "method": "k~",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.102.138.175",
-    "server_port": 8443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.102.174.147",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.102.138.175",
-    "server_port": 8443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "66.163.117.245",
-    "server_port": 443,
-    "password": "n87cM0Lv7Y3T",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.102.138.175",
-    "server_port": 8443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.102.174.147",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "lesson13.schoolpizorbz.xyz",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.102.138.212",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.102.138.175",
-    "server_port": 8443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "6bf329t.nl22.h1clayd.shop",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "48.103.231.2",
-    "server_port": 443,
-    "password": "s������9ٿ�ߞ�k�=�����6",
-    "method": "k~",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "15.204.233.41",
-    "server_port": 8882,
-    "password": "kDWvXYZoTBcGkC4",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "135.148.42.13",
-    "server_port": 8388,
-    "password": "itzvpn@321",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "172.111.38.72",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "40.160.86.43",
-    "server_port": 8388,
-    "password": "itzvpn@321",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.40.57.135",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "6bf329t.nl22.h1clayd.shop",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "password": "�G8",
+    "method": "��\u001f��������\u001aﯛo�~u�<��",
+    "remarks": "🇸🇬SG(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -3738,216 +1398,6 @@
     "server": "130.49.189.158",
     "server_port": 43558,
     "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "15.204.247.244",
-    "server_port": 443,
-    "password": "pKEW8JPByTVTLtM",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "149.40.57.133",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "216.105.168.18",
-    "server_port": 443,
-    "password": "bQZl7HDxSabr1FurTYQHFU",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "67.220.73.247",
-    "server_port": 443,
-    "password": "DGjtV63aPW3E",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "130.49.189.158",
-    "server_port": 43558,
-    "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "216.105.168.18",
-    "server_port": 443,
-    "password": "hCCWOcIsK5wrFz4OX70rWf",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "49.51.39.148",
-    "server_port": 443,
-    "password": "LCvps-199-168-136-193-bak8443",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "15.204.247.244",
-    "server_port": 4444,
-    "password": "pKEW8JPByTVTLtM",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "6bf329t.nl22.h1clayd.shop",
-    "server_port": 443,
-    "password": "��M�s�]�n�s�]",
-    "method": "{�xsO\u001a���s�",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "15.204.247.175",
-    "server_port": 8008,
-    "password": "XKFKl2rULjIp74",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "15.204.247.206",
-    "server_port": 4444,
-    "password": "pKEW8JPByTVTLtM",
-    "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "130.49.189.158",
-    "server_port": 43558,
-    "password": "dTCiTFnz\/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "38.99.82.34",
-    "server_port": 443,
-    "password": "TyWIy6paiFUX",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "130.49.189.158",
-    "server_port": 43558,
-    "password": "LNc9h\/4NA9Q6ZHNeYHoT5X\/fR9aoE9KQR1SWhVDHBog=",
     "method": "chacha20-ietf-poly1305",
     "remarks": "🇺🇸US(AzadNet.t.me)",
     "route": "all",
@@ -3975,6 +1425,81 @@
     "udpdns": false
   },
   {
+    "server": "184.174.69.147",
+    "server_port": 48048,
+    "password": "FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "130.49.189.158",
+    "server_port": 43558,
+    "password": "dTCiTFnz\/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "lists.damnsanket.link",
+    "server_port": 48048,
+    "password": "FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "130.49.189.158",
+    "server_port": 43558,
+    "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "85.117.240.159",
+    "server_port": 443,
+    "password": "ko�o�>׆��\u001c{~5",
+    "method": "��\u001e�f��n���",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
     "server": "15.204.247.124",
     "server_port": 2375,
     "password": "faBAoD54k87UJG7",
@@ -3990,10 +1515,25 @@
     "udpdns": false
   },
   {
-    "server": "37.19.198.160",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
+    "server": "130.49.189.158",
+    "server_port": 43558,
+    "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "130.49.189.158",
+    "server_port": 43558,
+    "password": "LNc9h\/4NA9Q6ZHNeYHoT5X\/fR9aoE9KQR1SWhVDHBog=",
+    "method": "chacha20-ietf-poly1305",
     "remarks": "🇺🇸US(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -4020,70 +1560,10 @@
     "udpdns": false
   },
   {
-    "server": "156.146.38.170",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
     "server": "149.40.57.134",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "37.19.198.244",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "173.244.56.6",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "37.19.198.243",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
     "remarks": "🇺🇸US(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -4110,7 +1590,7 @@
     "udpdns": false
   },
   {
-    "server": "156.146.38.169",
+    "server": "173.244.56.6",
     "server_port": 443,
     "password": "shadowsocks",
     "method": "aes-128-gcm",
@@ -4140,10 +1620,130 @@
     "udpdns": false
   },
   {
-    "server": "156.146.38.168",
+    "server": "jp.sth-outline.giize.com",
+    "server_port": 1081,
+    "password": "JGDTowVz1zQjcA3II5u6mA",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "108.158.198.2",
     "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-gcm",
+    "password": "��\u001b��:{�������z{^�k�w",
+    "method": "��6w�",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "172.237.13.73",
+    "server_port": 1080,
+    "password": "86d13a1c9e334f6b9e0373de70c51847",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "sg.sth-outline.giize.com",
+    "server_port": 1081,
+    "password": "vuguVfag2Zt5GjVeOGAp4A",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "172.237.73.233",
+    "server_port": 1080,
+    "password": "770ba7f9cee948518cb7d17b687e0542",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "sg.sth-outline.giize.com",
+    "server_port": 1081,
+    "password": "-W2B5aIckISJpMBMz-NaTw",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "sg.sth-outline.giize.com",
+    "server_port": 1081,
+    "password": "mXUlAb2kektPns0ThbCPmA",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "jp.sth-outline.giize.com",
+    "server_port": 1081,
+    "password": "l687GgWVkR2hOKCmp799zA",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "68.164.50.198",
+    "server_port": 44326,
+    "password": "1\/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==",
+    "method": "2022-blake3-aes-128-gcm",
     "remarks": "🇺🇸US(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -4170,11 +1770,11 @@
     "udpdns": false
   },
   {
-    "server": "108.181.88.2",
+    "server": "pub.plumstatic.com",
     "server_port": 443,
-    "password": "6yzcGxLalx0T",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -4185,11 +1785,56 @@
     "udpdns": false
   },
   {
-    "server": "131.143.214.224",
+    "server": "thumbs.plumstatic.com",
     "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇺🇸US(AzadNet.t.me)",
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "104.21.43.115",
+    "server_port": 443,
+    "password": "���^~��6ז�m�\u001a",
+    "method": "qƚ��w�mz��",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "pub.plumstatic.com",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "assets2.plumstatic.com",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
     "ipv6": false,
@@ -4215,10 +1860,10 @@
     "udpdns": false
   },
   {
-    "server": "104.18.42.98",
+    "server": "assets2.plumstatic.com",
     "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
     "remarks": "🇽🇽XX(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -4230,10 +1875,10 @@
     "udpdns": false
   },
   {
-    "server": "104.16.10.63",
+    "server": "thumbs.plumstatic.com",
     "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
     "remarks": "🇽🇽XX(AzadNet.t.me)",
     "route": "all",
     "remote_dns": "dns.google",
@@ -4245,7 +1890,112 @@
     "udpdns": false
   },
   {
-    "server": "104.18.42.98",
+    "server": "pub.plumstatic.com",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "172.67.191.35",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "cdn2.plumstatic.com",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "cdn.plumstatic.com",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "cdn.plumstatic.com",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "104.21.68.62",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "files2.plumstatic.com",
+    "server_port": 443,
+    "password": "{_���~uεӧ6��\u001f",
+    "method": "y��u���g\u001c�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "172.64.152.19",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4275,7 +2025,22 @@
     "udpdns": false
   },
   {
-    "server": "104.16.10.22",
+    "server": "188.114.96.9",
+    "server_port": 443,
+    "password": "�ߛ�g�q�8i�_�5",
+    "method": "�����������",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "104.18.42.98",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4290,7 +2055,22 @@
     "udpdns": false
   },
   {
-    "server": "172.64.152.19",
+    "server": "cdn2.plumstatic.com",
+    "server_port": 443,
+    "password": "�߽��~�N���|�_4",
+    "method": "s�4k�{�v�k�",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "104.16.10.63",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4305,7 +2085,7 @@
     "udpdns": false
   },
   {
-    "server": "172.67.217.240",
+    "server": "104.26.0.1",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4350,7 +2130,7 @@
     "udpdns": false
   },
   {
-    "server": "104.17.50.53",
+    "server": "162.159.254.3",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4365,7 +2145,22 @@
     "udpdns": false
   },
   {
-    "server": "104.16.111.195",
+    "server": "172.67.156.147",
+    "server_port": 443,
+    "password": "�G8",
+    "method": "��\u001f��������\u001aﯛo�~u�<��",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "104.17.50.53",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4410,7 +2205,7 @@
     "udpdns": false
   },
   {
-    "server": "162.159.254.3",
+    "server": "104.18.42.98",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4425,7 +2220,7 @@
     "udpdns": false
   },
   {
-    "server": "104.21.0.87",
+    "server": "104.16.111.195",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4440,7 +2235,7 @@
     "udpdns": false
   },
   {
-    "server": "104.16.10.84",
+    "server": "104.16.10.22",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4455,67 +2250,7 @@
     "udpdns": false
   },
   {
-    "server": "104.21.34.106",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇽🇽XX(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "104.17.50.227",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇽🇽XX(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "104.16.10.104",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇽🇽XX(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "104.21.0.87",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇽🇽XX(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "104.17.50.227",
+    "server": "104.24.31.89",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
@@ -4545,51 +2280,6 @@
     "udpdns": false
   },
   {
-    "server": "104.24.31.89",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇽🇽XX(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "188.114.98.0",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇽🇽XX(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
-    "server": "104.16.10.72",
-    "server_port": 443,
-    "password": "�G8",
-    "method": "��\u001f��������\u001aﯛo�~u�<��",
-    "remarks": "🇽🇽XX(AzadNet.t.me)",
-    "route": "all",
-    "remote_dns": "dns.google",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
-  },
-  {
     "server": "104.17.50.53",
     "server_port": 443,
     "password": "�G8",
@@ -4605,7 +2295,22 @@
     "udpdns": false
   },
   {
-    "server": "104.24.31.89",
+    "server": "104.21.34.106",
+    "server_port": 443,
+    "password": "�G8",
+    "method": "��\u001f��������\u001aﯛo�~u�<��",
+    "remarks": "🇽🇽XX(AzadNet.t.me)",
+    "route": "all",
+    "remote_dns": "dns.google",
+    "ipv6": false,
+    "metered": false,
+    "proxy_apps": {
+      "enabled": false
+    },
+    "udpdns": false
+  },
+  {
+    "server": "172.67.217.240",
     "server_port": 443,
     "password": "�G8",
     "method": "��\u001f��������\u001aﯛo�~u�<��",
